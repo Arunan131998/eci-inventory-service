@@ -29,7 +29,7 @@ async function seedInventory() {
 
   for (const row of rows) {
     const productId = String(row.product_id);
-    const sku = String(row.sku || `SKU-${row.product_id}`);
+    const sku = String(row.sku || `SKU${row.product_id}`);
     const warehouse = String(row.warehouse || 'WH-1');
     const onHand = Number(row.on_hand || 0);
     const reserved = Number(row.reserved || 0);
